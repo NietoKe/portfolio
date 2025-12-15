@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Sidebar CSS -->
+    <style>
+        .about-container {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        /* Sidebar (Facebook-like) */
+        .sidebar {
+            width: 250px;
+            min-height: 400px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 15px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 10px;
+            margin-bottom: 8px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover {
+            opacity: 0.8;
+        }
+
+        /* Main Content */
+        .about-content {
+            flex: 1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .about-content h2 {
+            margin-bottom: 10px;
+        }
+
+        .about-content p {
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .skills-list li {
+            margin-left: 20px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== TOP MENU ===== -->
+    <div class="menu">
+        <ul>
+            <h1>WEB<span>DEV</span></h1>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html" class="active">About Me</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <input type="search" placeholder="search here...">
+        </ul>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <div class="about-container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Profile Menu</h3>
+            <a href="#">Overview</a>
+            <a href="#">Skills</a>
+            <a href="#">Experience</a>
+            <a href="#">Education</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact Info</a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                Hello, my name is <strong>Erick Otieno</strong>. I am a passionate web developer
+                specializing in front-end development with a strong interest in building
+                responsive and user-friendly websites.
+            </p>
+
+            <p>
+                I enjoy turning ideas into real digital experiences using modern web technologies.
+                My focus is on clean code, good design, and performance.
+            </p>
+
+            <h3>My Skills</h3>
+            <ul class="skills-list">
+                <li>HTML5 & Semantic Markup</li>
+                <li>CSS3 (Flexbox, Grid, Animations)</li>
+                <li>JavaScript (DOM, Events)</li>
+                <li>PHP (Basic Backend)</li>
+                <li>SQL & Database Basics</li>
+            </ul>
+
+            <h3>Career Goals</h3>
+            <p>
+                My goal is to grow into a full-stack developer and work on meaningful projects
+                that solve real-world problems while continuously improving my skills.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer-container">
+        <div class="footer">
+            <div class="footer-header-1">
+                <h2>About</h2>
+                <a href="#">Blog</a>
+                <a href="#">News Letter</a>
+                <a href="#">Address</a>
+                <a href="#">Reviews</a>
+            </div>
+
+            <div class="footer-header-2">
+                <h2>Socials</h2>
+                <a href="#">Facebook</a>
+                <a href="#">X (Formerly Twitter)</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+            </div>
+
+            <div class="footer-header-3">
+                <h2>Contact Us</h2>
+                <a href="#">WhatsApp</a>
+                <a href="#">Gmail</a>
+                <a href="#">Address</a>
+                <a href="#">Reviews</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p> 🌐 Copyright &copy; 2025 Erick Otieno | All rights reserved.</p>
+    </div>
+
+</body>
+</html>
